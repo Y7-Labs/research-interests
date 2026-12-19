@@ -1,0 +1,40 @@
+/** @type {import('@docusaurus/types').Config} */
+const config = {
+  title: 'Y7 Labs Research',
+  tagline: 'Learn. Build. Serve.',
+  url: 'https://y7-labs.github.io',
+  baseUrl: '/y7-labs-research/',
+  organizationName: 'Y7-Labs',
+  projectName: 'y7-labs-research',
+  onBrokenLinks: 'throw',
+  markdown: {hooks: {onBrokenMarkdownLinks: 'throw'}},
+  trailingSlash: false,
+  i18n: {defaultLocale: 'en', locales: ['en', 'fr']},
+  presets: [
+    [
+      'classic',
+      {
+        docs: {routeBasePath: '/', sidebarPath: './sidebars.js', showLastUpdateTime: false},
+        blog: false,
+        theme: {customCss: './src/css/custom.css'},
+      },
+    ],
+  ],
+  themeConfig: {
+    navbar: {
+      title: 'Y7 Labs Research',
+      logo: {alt: 'Y7 Labs symbol', src: 'img/y7-symbol.svg'},
+      items: [
+        {href: 'https://y7labs.studio', label: 'Y7 Labs Studio', position: 'right'},
+        {type: 'localeDropdown', position: 'right'},
+      ],
+    },
+    footer: {
+      style: 'dark',
+      links: [{title: 'Y7 Labs', items: [{label: 'Y7 Labs Studio', href: 'https://y7labs.studio'}]}],
+      copyright: `© ${new Date().getFullYear()} Y7 Labs Studio`,
+    },
+    colorMode: {respectPrefersColorScheme: true},
+  },
+};
+module.exports = config;

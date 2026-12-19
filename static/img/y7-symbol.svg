@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 528 336" width="528" height="336">
+  <title>Y7 Labs Studio</title>
+  <g id="Standalone_Symbol">
+    <path id="Standalone_Symbol_Left_Blue" d="M 0.0,0.0 L 56.0,0.0 L 174.0,197.0 L 174.0,336.0 L 126.0,336.0 L 126.0,212.0 Z" fill="#057EF6" />
+    <path id="Standalone_Symbol_Merged_Cross_7" d="M 528.0,0.0 L 275.0,0.0 L 275.0,82.0 L 187.0,82.0 L 187.0,131.0 L 275.0,131.0 L 275.0,336.0 L 323.0,336.0 L 323.0,131.0 L 406.0,131.0 L 429.0,82.0 L 323.0,82.0 L 323.0,48.0 L 475.0,48.0 L 336.0,336.0 L 389.0,336.0 L 528.0,48.0 Z" fill="#FFFFFF" />
+    <path id="Standalone_Symbol_Inner_Triangle" d="M 348.0,155.0 L 394.0,155.0 L 348.0,250.0 Z" fill="#FFFFFF" />
+  </g>
+</svg>
