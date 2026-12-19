@@ -34,7 +34,11 @@ const config = {
       links: [{title: 'Y7 Labs', items: [{label: 'Y7 Labs Studio', href: 'https://y7labs.studio'}]}],
       copyright: `© ${new Date().getFullYear()} Y7 Labs Studio`,
     },
-    colorMode: {respectPrefersColorScheme: true},
+    colorMode: {
+      defaultMode: 'dark',
+      disableSwitch: true,
+      respectPrefersColorScheme: false,
+    },
   },
 };
 module.exports = config;

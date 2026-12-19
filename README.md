@@ -4,6 +4,8 @@ This repository contains the Y7 Labs Research foundation draft and a bilingual D
 
 The English source text lives in `docs/`. Its French translation lives in `i18n/fr/docusaurus-plugin-content-docs/current/`. Docusaurus supplies the language switch and locale routes. Keep the two languages aligned when revising a document. The portal adds navigation but does not change the scientific status of the documents.
 
+The documentation portal uses dark mode only; the language switch remains available.
+
 ## Local preview
 
 Requires Node.js 20 or later.
