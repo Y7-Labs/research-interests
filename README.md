@@ -14,4 +14,4 @@ npm run build
 npm run serve
 ```
 
-The configured base path is `/y7-labs-research/` for a possible GitHub Pages deployment. French pages use `/y7-labs-research/fr/`. Publishing the portal is a separate step. Check the organisation's chosen repository name and hosting path before deployment.
+The portal is published to GitHub Pages at `https://y7-labs.github.io/research-interests/`. French pages use `/research-interests/fr/`. The workflow in `.github/workflows/deploy.yml` builds both languages on each push to `main` and deploys the generated `build/` directory.
