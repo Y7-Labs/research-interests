@@ -2,8 +2,11 @@
 const config = {
   title: 'Y7 Labs Research',
   tagline: 'Learn. Build. Serve.',
-  url: 'https://y7-labs.github.io',
-  baseUrl: '/research-interests/',
+  url:
+    process.env.DOCS_DEPLOY_TARGET === 'cloudflare'
+      ? 'https://research.y7labs.studio'
+      : 'https://y7-labs.github.io',
+  baseUrl: process.env.DOCS_DEPLOY_TARGET === 'cloudflare' ? '/' : '/research-interests/',
   organizationName: 'Y7-Labs',
   projectName: 'research-interests',
   onBrokenLinks: 'throw',

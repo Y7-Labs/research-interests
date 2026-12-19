@@ -17,3 +17,5 @@ npm run serve
 ```
 
 The portal is published to GitHub Pages at `https://y7-labs.github.io/research-interests/`. French pages use `/research-interests/fr/`. The workflow in `.github/workflows/deploy.yml` builds both languages on each push to `main` and deploys the generated `build/` directory.
+
+The Cloudflare deployment targets `https://research.y7labs.studio/` and `/fr/` with a static-assets Worker. Run `.github/workflows/deploy-cloudflare.yml` manually after setting repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. That workflow builds Docusaurus with `DOCS_DEPLOY_TARGET=cloudflare`, checks the deployment locally, and publishes `build/`. GitHub Pages remains available until the Cloudflare domain is verified.
