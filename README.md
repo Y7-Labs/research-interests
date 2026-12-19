@@ -1,0 +1,17 @@
+# Y7 Labs Research documents
+
+This repository contains the Y7 Labs Research foundation draft and a bilingual Docusaurus portal for reading it. The first programme, Agentic Software Engineering & Human-Agent Collaboration (P01), is maintained separately in [ASWE](https://github.com/Y7-Labs/ASWE). These documents describe a research direction and proposed methods; they do not report new experiments or validated findings.
+
+The English source text lives in `docs/`. Its French translation lives in `i18n/fr/docusaurus-plugin-content-docs/current/`. Docusaurus supplies the language switch and locale routes. Keep the two languages aligned when revising a document. The portal adds navigation but does not change the scientific status of the documents.
+
+## Local preview
+
+Requires Node.js 20 or later.
+
+```sh
+npm install
+npm run build
+npm run serve
+```
+
+The configured base path is `/y7-labs-research/` for a possible GitHub Pages deployment. French pages use `/y7-labs-research/fr/`. Publishing the portal is a separate step. Check the organisation's chosen repository name and hosting path before deployment.
